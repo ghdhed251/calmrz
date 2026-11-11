@@ -115,7 +115,8 @@ window.SCHOOL_DATA = {
     "RSJ-Chi": "Reading (Chi)",
     "RSJ-Eng": "Reading (Eng)",
     "BADM": "Badminton",
-    "ASA": "After School Activity"
+    "ASA": "After School Activity",
+    "MAT-R": "Math Remedial"
   },
   "timetable": {
     "1": [
@@ -1699,14 +1700,34 @@ window.SCHOOL_DATA = {
       "text": "F.1 & BYP Parents Day"
     },
     {
+      "start": "2026-09-08",
+      "end": "2026-09-08",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2026-09-15",
+      "end": "2026-09-15",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2026-09-21",
       "end": "2026-09-21",
       "text": "Confirmation of F.1 & F.2–4 new students for school teams"
     },
     {
+      "start": "2026-09-22",
+      "end": "2026-09-22",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2026-09-26",
       "end": "2026-09-26",
       "text": "Day following Mid-Autumn Festival"
+    },
+    {
+      "start": "2026-09-29",
+      "end": "2026-09-29",
+      "text": "Badminton Class"
     },
     {
       "start": "2026-10-01",
@@ -1717,6 +1738,11 @@ window.SCHOOL_DATA = {
       "start": "2026-10-02",
       "end": "2026-10-02",
       "text": "PTA AGM"
+    },
+    {
+      "start": "2026-10-06",
+      "end": "2026-10-06",
+      "text": "Badminton Class"
     },
     {
       "start": "2026-10-10",
@@ -1749,6 +1775,11 @@ window.SCHOOL_DATA = {
       "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
     },
     {
+      "start": "2026-10-27",
+      "end": "2026-10-27",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2026-10-28",
       "end": "2026-10-29",
       "text": "Sports Day"
@@ -1769,6 +1800,11 @@ window.SCHOOL_DATA = {
       "text": "Dunman High School Visit"
     },
     {
+      "start": "2026-11-03",
+      "end": "2026-11-03",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2026-11-06",
       "end": "2026-11-06",
       "text": "School Picnic"
@@ -1782,6 +1818,11 @@ window.SCHOOL_DATA = {
       "start": "2026-11-09",
       "end": "2026-11-09",
       "text": "Transition Period for Winter Uniform"
+    },
+    {
+      "start": "2026-11-10",
+      "end": "2026-11-10",
+      "text": "Badminton Class"
     },
     {
       "start": "2026-11-13",
@@ -1814,6 +1855,16 @@ window.SCHOOL_DATA = {
       "text": "F.1 Admission Phase 1 Application"
     },
     {
+      "start": "2026-11-17",
+      "end": "2026-11-17",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2026-11-18",
+      "end": "2026-11-18",
+      "text": "Mathematics Remedial Class"
+    },
+    {
       "start": "2026-11-20",
       "end": "2026-11-20",
       "text": "Buy Lunch"
@@ -1834,6 +1885,16 @@ window.SCHOOL_DATA = {
       "text": "School Holiday after School Open Day"
     },
     {
+      "start": "2026-11-24",
+      "end": "2026-11-24",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2026-11-25",
+      "end": "2026-11-25",
+      "text": "Mathematics Remedial Class"
+    },
+    {
       "start": "2026-11-26",
       "end": "2026-11-26",
       "text": "Buy Lunch"
@@ -1849,9 +1910,44 @@ window.SCHOOL_DATA = {
       "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
     },
     {
+      "start": "2026-12-01",
+      "end": "2026-12-01",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "text": "Mathematics Remedial Class"
+    },
+    {
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "text": "Buy Lunch"
+    },
+    {
       "start": "2026-12-05",
       "end": "2026-12-05",
       "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "text": "Buy Lunch"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "text": "Mathematics Remedial Class"
+    },
+    {
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "text": "Buy Lunch"
     },
     {
       "start": "2026-12-11",
@@ -1862,6 +1958,16 @@ window.SCHOOL_DATA = {
       "start": "2026-12-12",
       "end": "2026-12-12",
       "text": "Night Observation (18:30–20:30 @ Astronomy Center)"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "text": "Buy Lunch"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "text": "Badminton Class"
     },
     {
       "start": "2026-12-19",
@@ -1914,6 +2020,11 @@ window.SCHOOL_DATA = {
       "text": "Commencement of Second Term"
     },
     {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-01-27",
       "end": "2027-02-23",
       "text": "F.6 DSE / IB Mock Examination"
@@ -1929,14 +2040,29 @@ window.SCHOOL_DATA = {
       "text": "PTA Annual Dinner"
     },
     {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-02-04",
       "end": "2027-02-14",
       "text": "Lunar New Year Holiday"
     },
     {
+      "start": "2027-02-16",
+      "end": "2027-02-16",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-02-20",
       "end": "2027-02-20",
       "text": "Parents Day (F.1–5)"
+    },
+    {
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "text": "Badminton Class"
     },
     {
       "start": "2027-02-24",
@@ -1969,6 +2095,11 @@ window.SCHOOL_DATA = {
       "text": "Proposed SU Application Briefing"
     },
     {
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-03-05",
       "end": "2027-03-05",
       "text": "IB Information Night"
@@ -1982,6 +2113,16 @@ window.SCHOOL_DATA = {
       "start": "2027-03-08",
       "end": "2027-03-08",
       "text": "F.1 Admission Result Release"
+    },
+    {
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2027-03-16",
+      "end": "2027-03-16",
+      "text": "Badminton Class"
     },
     {
       "start": "2027-03-17",
@@ -2045,6 +2186,16 @@ window.SCHOOL_DATA = {
       "text": "STEAM Week"
     },
     {
+      "start": "2027-04-13",
+      "end": "2027-04-13",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2027-04-20",
+      "end": "2027-04-20",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-04-23",
       "end": "2027-04-30",
       "text": "F.1–5 Sunshine Call"
@@ -2060,6 +2211,11 @@ window.SCHOOL_DATA = {
       "text": "IB Examination"
     },
     {
+      "start": "2027-04-27",
+      "end": "2027-04-27",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-04-28",
       "end": "2027-04-29",
       "text": "F.3 TSA Oral Test"
@@ -2068,6 +2224,11 @@ window.SCHOOL_DATA = {
       "start": "2027-05-01",
       "end": "2027-05-01",
       "text": "Labour Day"
+    },
+    {
+      "start": "2027-05-04",
+      "end": "2027-05-04",
+      "text": "Badminton Class"
     },
     {
       "start": "2027-05-05",
@@ -2080,9 +2241,24 @@ window.SCHOOL_DATA = {
       "text": "Hostel Application"
     },
     {
+      "start": "2027-05-11",
+      "end": "2027-05-11",
+      "text": "Badminton Class"
+    },
+    {
       "start": "2027-05-13",
       "end": "2027-05-13",
       "text": "Birthday of the Buddha"
+    },
+    {
+      "start": "2027-05-18",
+      "end": "2027-05-18",
+      "text": "Badminton Class"
+    },
+    {
+      "start": "2027-05-25",
+      "end": "2027-05-25",
+      "text": "Badminton Class"
     },
     {
       "start": "2027-06-01",
