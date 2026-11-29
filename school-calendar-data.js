@@ -1957,7 +1957,7 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "text": "Night Observation (18:30–20:30 @ Astronomy Center)"
+      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
     },
     {
       "start": "2026-12-15",
@@ -1972,7 +1972,7 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-12-19",
       "end": "2026-12-19",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Night Observation (18:30–20:30 @ Astronomy Center)"
     },
     {
       "start": "2026-12-21",
