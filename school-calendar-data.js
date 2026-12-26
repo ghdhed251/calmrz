@@ -2078,7 +2078,7 @@ window.SCHOOL_DATA = {
       "end": "2027-01-13",
       "text": "Chi Speaking",
       "time": "10:30",
-      "location": "Rm602",
+      "location": "Rm 602",
       "url": "ExamS1T1ChiSpeak.pdf"
     },
     {
@@ -2091,8 +2091,8 @@ window.SCHOOL_DATA = {
       "start": "2027-01-14",
       "end": "2027-01-14",
       "text": "Eng Speaking",
-      "time": "10:20",
-      "location": "Rm604",
+      "time": "10:25",
+      "location": "Rm 601 > 604",
       "url": "ExamS1T1EngSpeak.pdf"
     },
     {
