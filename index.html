@@ -841,6 +841,18 @@
     margin-right: 6px;
     color: #ff8a3d;
   }
+  .notes li .meta {
+    font-size: 11px;
+    color: #d4c48a;
+    font-weight: 400;
+  }
+  .notes li a {
+    color: #5ad2ff;
+    text-decoration: underline;
+  }
+  .notes li a:hover {
+    color: #ffe566;
+  }
 
   .lesson {
     display: grid;
@@ -1857,6 +1869,19 @@ function eventAppliesToDay(ev, key) {
 function eventsFor(key) {
   return EVENTS.filter(ev => eventAppliesToDay(ev, key));
 }
+function eventMetaHtml(ev) {
+  const bits = [];
+  if (ev.time) bits.push(ev.time);
+  if (ev.location) bits.push(ev.location);
+  return bits.length ? ` <span class="meta">${bits.join(" · ")}</span>` : "";
+}
+function eventDescHtml(ev) {
+  let desc = ev.text || "";
+  if (ev.url) {
+    desc = `<a href="${ev.url}" target="_blank" rel="noopener">${desc}</a>`;
+  }
+  return desc + eventMetaHtml(ev);
+}
 function noteRangeLabel(ev, y, m) {
   const prefix = `${y}-${String(m).padStart(2,"0")}`;
   const monthStart = `${prefix}-01`;
@@ -2186,7 +2211,7 @@ function openDay(key, cell) {
 
   if (dayNotes.length) {
     left += `<h3 class="sec bar">${dd} ${MONTHS_SHORT[m-1]}</h3><ul class="notes">`;
-    dayNotes.forEach(ev => { left += `<li>${ev.text}</li>`; });
+    dayNotes.forEach(ev => { left += `<li>${eventDescHtml(ev)}</li>`; });
     left += `</ul>`;
   }
   if (restNotes.length) {
@@ -2194,7 +2219,7 @@ function openDay(key, cell) {
     restNotes.forEach(ev => {
       const label = noteRangeLabel(ev, y, m);
       const schoolOnly = ev.start !== ev.end && !eventSpansAllDays(ev);
-      left += `<li class="rest" data-start="${ev.start}" data-end="${ev.end}" data-school="${schoolOnly ? "1" : "0"}"><span class="when">${label}</span>${ev.text}</li>`;
+      left += `<li class="rest" data-start="${ev.start}" data-end="${ev.end}" data-school="${schoolOnly ? "1" : "0"}"><span class="when">${label}</span>${eventDescHtml(ev)}</li>`;
     });
     left += `</ul>`;
   }

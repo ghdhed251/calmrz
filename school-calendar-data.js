@@ -1772,7 +1772,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-10-24",
       "end": "2026-10-24",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Astronomy 101",
+      "time": "10:00–12:00",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-10-27",
@@ -1812,7 +1814,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-11-07",
       "end": "2026-11-07",
-      "text": "Night Observation (18:30–20:30 @ Astronomy Center)"
+      "text": "Night Observation",
+      "time": "18:30–20:30",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-11-09",
@@ -1832,7 +1836,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-11-14",
       "end": "2026-11-14",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Astronomy 101",
+      "time": "10:00–12:00",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-11-14",
@@ -1907,7 +1913,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-11-28",
       "end": "2026-11-28",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Astronomy 101",
+      "time": "10:00–12:00",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-12-01",
@@ -1927,7 +1935,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-12-05",
       "end": "2026-12-05",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Astronomy 101",
+      "time": "10:00–12:00",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-12-08",
@@ -1957,7 +1967,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "text": "Astronomy 101 (10:00–12:00 @ Astronomy Center)"
+      "text": "Astronomy 101",
+      "time": "10:00–12:00",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-12-15",
@@ -1972,7 +1984,9 @@ window.SCHOOL_DATA = {
     {
       "start": "2026-12-19",
       "end": "2026-12-19",
-      "text": "Night Observation (18:30–20:30 @ Astronomy Center)"
+      "text": "Night Observation",
+      "time": "18:30–20:30",
+      "location": "Astronomy Center"
     },
     {
       "start": "2026-12-21",
@@ -1996,13 +2010,96 @@ window.SCHOOL_DATA = {
     },
     {
       "start": "2027-01-04",
-      "end": "2027-01-19",
-      "text": "First Term Examination (Special Cycle for F.6)"
+      "end": "2027-01-04",
+      "text": "Integrated Science",
+      "time": "8:30-9:30"
+    },
+    {
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "text": "Eng Writing & Literature",
+      "time": "8:30-9:45"
     },
     {
       "start": "2027-01-06",
       "end": "2027-01-06",
       "text": "Staff Development Day (2)"
+    },
+    {
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "text": "Maths",
+      "time": "8:30-10:00"
+    },
+    {
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "text": "Computer",
+      "time": "10:30-11:00"
+    },
+    {
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "text": "Chi His",
+      "time": "8:30-9:30"
+    },
+    {
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "text": "PE",
+      "time": "10:00-10:20"
+    },
+    {
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "text": "Chi Reading",
+      "time": "8:30-9:30"
+    },
+    {
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "text": "Geography",
+      "time": "8:30-9:30"
+    },
+    {
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "text": "CES",
+      "time": "10:00-10:30"
+    },
+    {
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "text": "Chi Writing",
+      "time": "8:30-9:45"
+    },
+    {
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "text": "Chi Speaking",
+      "time": "10:30",
+      "location": "Rm602",
+      "url": "ExamS1T1ChiSpeak.pdf"
+    },
+    {
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "text": "Eng Reading, Vocab, Grammar",
+      "time": "8:30-9:45"
+    },
+    {
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "text": "Eng Speaking",
+      "time": "10:20",
+      "location": "Rm604",
+      "url": "ExamS1T1EngSpeak.pdf"
+    },
+    {
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "text": "Eng Listening, Integrated Task",
+      "time": "8:30-9:30"
     },
     {
       "start": "2027-01-16",
@@ -2015,9 +2112,30 @@ window.SCHOOL_DATA = {
       "text": "School Holiday after F.1 Admission Interview"
     },
     {
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "text": "History",
+      "time": "8:30-9:30"
+    },
+    {
       "start": "2027-01-20",
       "end": "2027-01-20",
       "text": "Commencement of Second Term"
+    },
+    {
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "text": "Buy Lunch"
+    },
+    {
+      "start": "2027-01-25",
+      "end": "2027-01-25",
+      "text": "Buy Lunch"
+    },
+    {
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "text": "Buy Lunch"
     },
     {
       "start": "2027-01-26",
@@ -2042,6 +2160,11 @@ window.SCHOOL_DATA = {
     {
       "start": "2027-02-02",
       "end": "2027-02-02",
+      "text": "Buy Lunch"
+    },
+    {
+      "start": "2027-02-02",
+      "end": "2027-02-02",
       "text": "Badminton Class"
     },
     {
@@ -2050,9 +2173,19 @@ window.SCHOOL_DATA = {
       "text": "Lunar New Year Holiday"
     },
     {
+      "start": "2027-02-15",
+      "end": "2027-02-15",
+      "text": "Buy Lunch"
+    },
+    {
       "start": "2027-02-16",
       "end": "2027-02-16",
       "text": "Badminton Class"
+    },
+    {
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "text": "Buy Lunch"
     },
     {
       "start": "2027-02-20",
@@ -2063,6 +2196,11 @@ window.SCHOOL_DATA = {
       "start": "2027-02-23",
       "end": "2027-02-23",
       "text": "Badminton Class"
+    },
+    {
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "text": "Buy Lunch"
     },
     {
       "start": "2027-02-24",
